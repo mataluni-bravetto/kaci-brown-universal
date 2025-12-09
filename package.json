@@ -1,0 +1,42 @@
+{
+  "name": "@abeone/kaci-brown-universal",
+  "version": "1.0.0",
+  "description": "AbëONE Universal Guardian Suite × Full Power × Everywhere × ONE (Kaci Brown)",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "kaci": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/index.js",
+    "cli": "node dist/cli.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "abeone",
+    "guardian",
+    "universal",
+    "kaci-brown",
+    "cursor",
+    "replit",
+    "vscode"
+  ],
+  "author": "AbëONE",
+  "license": "MIT",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "dependencies": {},
+  "devDependencies": {
+    "typescript": "^5.3.3",
+    "@types/node": "^20.10.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
+
